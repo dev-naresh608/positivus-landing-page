@@ -1,6 +1,6 @@
 # 🚀 Positivus Landing Page
 
-A responsive frontend implementation of the **Positivus Digital Marketing Agency Landing Page**, built using **HTML5** and **CSS3**. This project was created to strengthen my frontend development skills by converting a modern Figma Community design into a fully responsive website.
+A responsive frontend implementation of the **Positivus Digital Marketing Agency Landing Page**, built using **HTML5**, **CSS3** and **vanilla JavaScript**. This project was created to strengthen my frontend development skills by converting a modern Figma Community design into a fully responsive website.
 
 > **Note:** This project focuses on frontend implementation and responsive web development. The original UI/UX design belongs to its respective creator on the Figma Community.
 
@@ -9,8 +9,12 @@ A responsive frontend implementation of the **Positivus Digital Marketing Agency
 
 ## ✨ Features
 
-- 📱 Fully responsive design
-- 🧭 Responsive navigation bar
+- 📱 Fully responsive design (tested from 320px to 1920px)
+- 🧭 Responsive navigation bar with a mobile hamburger menu
+- 🔗 Smooth scrolling to sections from the navbar and CTA buttons
+- ➕ Working process accordion (expand / collapse each step)
+- 👥 Team section with "view all / view less" toggle
+- ✉️ Contact form with send-message feedback
 - 🎯 Hero section with call-to-action
 - 💼 Services section
 - 📊 Case studies section
@@ -18,7 +22,7 @@ A responsive frontend implementation of the **Positivus Digital Marketing Agency
 - 👥 Team members section
 - 💬 Testimonials section
 - 📞 Contact section
-- 📄 Structured footer
+- 📄 Structured footer with design credits & social links
 - 🎨 Modern and clean UI
 
 ---
@@ -29,6 +33,7 @@ A responsive frontend implementation of the **Positivus Digital Marketing Agency
 - CSS3
 - Flexbox
 - CSS Grid
+- JavaScript (vanilla)
 
 ---
 
@@ -40,6 +45,7 @@ This project helped me improve my understanding of:
 - CSS Flexbox & Grid layouts
 - Reusable UI components
 - Section-based webpage architecture
+- DOM manipulation with vanilla JavaScript (menu, accordion, toggles)
 - Modern landing page development
 - Writing cleaner and more maintainable HTML & CSS
 
@@ -51,15 +57,17 @@ This project helped me improve my understanding of:
 positivus-landing-page/
 │
 ├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── preview.png
+│   ├── img/
+│   ├── icon/
+│   ├── logo/
+│   ├── preview_desktop.png
+│   └── preview_mobile.png
 │
 ├── style.css
+├── script.js
 │
 ├── index.html
 ├── README.md
-└── .gitignore
 ```
 
 ---
@@ -102,7 +110,9 @@ All design rights belong to the original designer.
 
 ### Frontend Implementation
 
-The HTML and CSS code for this project was implemented by **Naresh Chaudhary** as part of my frontend development journey and portfolio.
+The HTML and CSS code for this project was implemented by **Naresh Chaudhary** as part of my frontend learning journey and portfolio.
+
+> **Disclaimer:** This project is for learning and portfolio purposes only. It is not affiliated with the original designer, and no ownership of the design is claimed.
 
 ---
 
